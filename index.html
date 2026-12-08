@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f3ec" />
+  <title>Word of the Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Word of the Day home">
+      <span class="brand-mark">W</span>
+      <span>Word of the Day</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <button class="icon-button" id="calendarButton" aria-label="Open calendar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M3.5 9h17M5.5 4h13a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg>
+      </button>
+      <button class="icon-button" id="themeButton" aria-label="Toggle dark mode">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="date-row">
+      <p id="todayDate"></p>
+      <span class="edition">Daily edition <span aria-hidden="true">✦</span></span>
+    </div>
+
+    <article class="word-card">
+      <section class="word-heading">
+        <div>
+          <p class="eyebrow">Today's word</p>
+          <h1 id="wordName">Serendipity</h1>
+          <div class="pronunciation">
+            <span id="phonetic">/ˌserənˈdipədē/</span>
+            <button class="sound-button" id="soundButton" aria-label="Hear pronunciation">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+            </button>
+          </section>
+        </div>
+      </section>
+
+      <section class="details-grid">
+        <div class="definition-block">
+          <p class="label">Definition</p>
+          <p class="definition" id="definition">The occurrence of happy or beneficial discoveries by chance.</p>
+          <p class="part-of-speech" id="partOfSpeech">noun</p>
+        </div>
+
+        <div class="example-block">
+          <p class="label">In a sentence</p>
+          <blockquote id="example">“Finding that tiny bookshop on our rainy walk was pure serendipity.”</blockquote>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button class="primary-button" id="saveButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></svg>
+          <span>Save word</span>
+        </button>
+        <button class="secondary-button" id="shareButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg>
+          Share
+        </button>
+      </section>
+    </article>
+
+    <section class="extras">
+      <p class="label">A little extra</p>
+      <p class="etymology" id="etymology">Coined in 1754 by Horace Walpole, inspired by a Persian fairy tale called <em>The Three Princes of Serendip</em>.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
